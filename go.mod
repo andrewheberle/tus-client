@@ -7,7 +7,7 @@ require (
 	github.com/andrewheberle/simplecommand v0.5.1
 	github.com/andrewheberle/ubolt v1.7.3
 	github.com/bep/simplecobra v0.7.0
-	github.com/eventials/go-tus v0.0.0-20220610120217-05d0564bb571
+	github.com/eventials/go-tus v0.0.0-20261207165416-873df3110e17
 	github.com/glebarez/go-sqlite v1.22.0
 	github.com/kirsle/configdir v0.0.0-20170128060238-e45d2f54772f
 	github.com/schollz/progressbar/v3 v3.18.0
